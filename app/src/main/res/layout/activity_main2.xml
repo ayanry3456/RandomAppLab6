@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="#FFE8F0E8"
+    android:padding="16dp"
+    tools:context=".MainActivity2">
+
+    <TextView
+        android:id="@+id/titleText2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Угадай число"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#2C5F2D"
+        android:layout_marginTop="40dp" />
+
+    <TextView
+        android:id="@+id/hintText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Угадайте число от 0 до ???"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/rangeInfoText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Конец диапазона: ?"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:layout_marginTop="16dp" />
+
+    <EditText
+        android:id="@+id/guessInput"
+        android:layout_width="200dp"
+        android:layout_height="60dp"
+        android:hint="Введите число"
+        android:inputType="number"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:layout_marginTop="60dp" />
+
+    <Button
+        android:id="@+id/submitButton"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:text="Проверить"
+        android:textSize="18sp"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/messageText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:textSize="18sp"
+        android:textColor="#D2691E"
+        android:layout_marginTop="30dp" />
+
+    <TextView
+        android:id="@+id/attemptsText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Попыток: 0"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginTop="20dp" />
+
+    <Button
+        android:id="@+id/newGameButton"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:text="Новая игра"
+        android:layout_marginTop="30dp" />
+
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="wrap_content"
+        android:layout_height="50dp"
+        android:text="Назад"
+        android:layout_marginTop="30dp" />
+
+</LinearLayout>
